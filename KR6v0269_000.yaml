@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0269/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 靜明等修塔造像記
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0062.xml
+    old_id: I01n0062
+hash: sha256:ace969eb0b9ae7754e9245ae1171ba4dc3db6ce8dabb8ab04e5a6edb378c6468

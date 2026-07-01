@@ -1,0 +1,75 @@
+canonical_identifier: bkk:krp/KR6v0269/v1
+canonical_location: https://kanripo.org/bkk/KR6v0269/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 靜明等修塔造像記
+  identifiers:
+    alt_id:
+    - I01n0062
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0062.xml
+    old_id: I01n0062
+  edition:
+    short: bkk
+editions:
+- short: 佛拓
+  label: 佛拓
+  source_xml_id: wit.orig
+- short: 史
+  label: 史
+  source_xml_id: wit1
+- short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0269_000.yaml, hash: 'sha256:ace969eb0b9ae7754e9245ae1171ba4dc3db6ce8dabb8ab04e5a6edb378c6468'}
+  - {seq: 1, filename: KR6v0269_001.yaml, hash: 'sha256:b31ac194773098a54a06662a53a3f27bbaa28119fdd7150fbe46e0486f5f7008'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0269_001.markers.yaml, hash: 'sha256:fc38ec875b03207c158b128eca0eaff21d4ceb71baf5f8e98f688c1f92819687'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0269_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 1509
+  label: 靜明等修塔造像記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0269_I_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 之一　碑陰
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0269_I_001-mulu-2
+    span:
+    - body
+    - 1341
+    - 1341
+  label: 之二　碑側
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0269_I_001-mulu-3
+    span:
+    - body
+    - 1429
+    - 1429
+  label: 之三　碑側
+  type: mulu
+  level: 1
+hash: sha256:772540de30d08d388659ceff6dece1f0d4253f4ab54338c46261654362f89f57
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

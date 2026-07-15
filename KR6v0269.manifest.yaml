@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0269/v1
 canonical_location: https://kanripo.org/bkk/KR6v0269/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 靜明等修塔造像記
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0269_000.yaml, hash: 'sha256:ace969eb0b9ae7754e9245ae1171ba4dc3db6ce8dabb8ab04e5a6edb378c6468'}
-  - {seq: 1, filename: KR6v0269_001.yaml, hash: 'sha256:40677126df5b8ae60ef1cb99f22bdd401b5df2b4cda82914d04736ca80de93bd'}
+  - {seq: 1, filename: KR6v0269_001.yaml, hash: 'sha256:9c2de64b9cd4a8dde32505fb13b583df78520503872d912e75f013a7aa5b3d3e'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0269_000.markers.yaml, hash: 'sha256:5bc825674a74445064e42f9e66cecfe7b8bb5f7b1ba252835fa92f0286d58b03'}
-  - {seq: 1, role: markers, filename: assets/KR6v0269_001.markers.yaml, hash: 'sha256:f4828d74b8bc8a988ca6e6112901a1497fec6eee21bda37a521509624717558f'}
+  - {seq: 1, role: markers, filename: assets/KR6v0269_001.markers.yaml, hash: 'sha256:4b3540f4056ebb29081c4eed1a36a11fa59d9ba0bd834295bbf5ffbcacfc7af6'}
 table_of_contents:
 - ref:
     seq: 1
@@ -70,4 +70,7 @@ table_of_contents:
   label: 之三　碑側
   type: mulu
   level: 1
-hash: sha256:abdfaed0522fa8f4a913910c4936974a41b20dae79f390a34fe100861d7ec443
+hash: sha256:7376561bae7d20fc9c7d6d8da6f6a7d263a3edb11a1c4730aa88a3badee869ce
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
